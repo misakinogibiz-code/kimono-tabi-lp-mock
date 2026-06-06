@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>着物で、旅をしよう。｜全国の観光地着物レンタルガイド</title>
+<meta name="description" content="全国の観光地で楽しめる着物レンタル店を、エリア・観光地別に比較できるガイド。浅草・京都・鎌倉・金沢など30以上の街から、あなたの旅にぴったりの着物体験が見つかります。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<!-- ====================================================== -->
+<!-- 1. ヘッダー -->
+<!-- ====================================================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="/" class="logo">
+      <span class="logo-mark">和</span>
+      <span class="logo-text">きものたび</span>
+    </a>
+    <nav class="global-nav">
+      <a href="#season">今月の特集</a>
+      <a href="#search">探し方</a>
+      <a href="#grid">観光地一覧</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="hamburger" aria-label="メニューを開く" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ====================================================== -->
+<!-- 2. ファーストビュー -->
+<!-- ====================================================== -->
+<section class="fv">
+  <video class="fv-bg" autoplay muted loop playsinline poster="assets/images/fv-poster.webp">
+    <source src="assets/videos/fv.webm" type="video/webm" />
+    <source src="assets/videos/fv.mp4" type="video/mp4" />
+  </video>
+  <div class="fv-overlay"></div>
+
+  <div class="fv-inner">
+    <p class="fv-eyebrow">― KIMONO TRIP ―</p>
+    <h1 class="fv-copy">
+      着物で、<br />
+      旅をしよう。
+    </h1>
+    <p class="fv-lead">
+      全国30以上の観光地から、<br class="sp-only" />
+      あなたの旅にぴったりの着物体験を。
+    </p>
+
+    <!-- 検索バー -->
+    <div class="fv-search" id="fvSearch">
+      <span class="search-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-3.5-3.5"/></svg>
+      </span>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="観光地を検索（例：浅草、京都、鎌倉）"
+        autocomplete="off"
+        aria-label="観光地を検索"
+      />
+      <div class="search-suggest" id="searchSuggest" role="listbox"></div>
+    </div>
+
+    <!-- ピル6つ -->
+    <div class="fv-pills" id="fvPills">
+      <!-- JSで動的生成 -->
+    </div>
+
+    <div class="fv-scroll" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 3. セカンドビュー：今月の季節特集 -->
+<!-- ====================================================== -->
+<section class="season" id="season">
+  <div class="container">
+    <p class="section-eyebrow">― 6月のおすすめ ―</p>
+    <h2 class="section-title">
+      紫陽花と着物の、<br />
+      雨上がりの散歩道。
+    </h2>
+    <p class="section-lead">
+      しっとりと濡れた石畳に、淡い藤色や生成りの一着が映える季節。<br />
+      今月は、6月の風情が際立つ3つの観光地をご紹介します。
+    </p>
+
+    <div class="season-cards" id="seasonCards">
+      <article class="season-card">
+        <a href="#" class="season-card-link">
+          <div class="season-card-img">
+            <img src="assets/images/season/kamakura-ajisai.webp" alt="鎌倉の紫陽花" loading="lazy" />
+          </div>
+          <div class="season-card-body">
+            <p class="season-card-tag">鎌倉</p>
+            <h3 class="season-card-name">紫陽花の小径</h3>
+            <p class="season-card-desc">明月院・長谷寺の紫陽花と、小町通りの賑わいを着物で歩く。</p>
+            <div class="season-card-meta">
+              <span class="meta-rating">★ 4.7</span>
+              <span class="meta-stores">5店舗</span>
+              <span class="meta-price">¥2,800〜</span>
+            </div>
+            <span class="season-card-cta">記事を見る <em>→</em></span>
+          </div>
+        </a>
+      </article>
+
+      <article class="season-card">
+        <a href="#" class="season-card-link">
+          <div class="season-card-img">
+            <img src="assets/images/season/arashiyama-aomomiji.webp" alt="嵐山の青もみじ" loading="lazy" />
+          </div>
+          <div class="season-card-body">
+            <p class="season-card-tag">京都・嵐山</p>
+            <h3 class="season-card-name">青もみじの竹林</h3>
+            <p class="season-card-desc">梅雨の合間の柔らかな光に、青もみじと竹林が映える季節。</p>
+            <div class="season-card-meta">
+              <span class="meta-rating">★ 4.8</span>
+              <span class="meta-stores">5店舗</span>
+              <span class="meta-price">¥3,000〜</span>
+            </div>
+            <span class="season-card-cta">記事を見る <em>→</em></span>
+          </div>
+        </a>
+      </article>
+
+      <article class="season-card">
+        <a href="#" class="season-card-link">
+          <div class="season-card-img">
+            <img src="assets/images/season/dazaifu-shinryoku.webp" alt="太宰府の新緑" loading="lazy" />
+          </div>
+          <div class="season-card-body">
+            <p class="season-card-tag">太宰府</p>
+            <h3 class="season-card-name">新緑の参道</h3>
+            <p class="season-card-desc">天満宮までの参道を、初夏の風と一緒に着物で巡る。</p>
+            <div class="season-card-meta">
+              <span class="meta-rating">★ 4.6</span>
+              <span class="meta-stores">5店舗</span>
+              <span class="meta-price">¥2,800〜</span>
+            </div>
+            <span class="season-card-cta">記事を見る <em>→</em></span>
+          </div>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 4. サードビュー：探し方を選ぶ -->
+<!-- ====================================================== -->
+<section class="finder" id="search">
+  <div class="container">
+    <p class="section-eyebrow">― 旅の見つけ方 ―</p>
+    <h2 class="section-title">
+      あなたに合う、<br />
+      探し方を選んでください。
+    </h2>
+
+    <div class="finder-cards">
+      <a href="#grid" class="finder-card">
+        <div class="finder-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s-7-7.5-7-12a7 7 0 0 1 14 0c0 4.5-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        </div>
+        <h3 class="finder-title">観光地から探す</h3>
+        <p class="finder-desc">30以上の観光地から旅先を選ぶ</p>
+        <p class="finder-sample">浅草・京都・鎌倉・川越…</p>
+        <span class="finder-cta">一覧へ <em>→</em></span>
+      </a>
+
+      <a href="#area" class="finder-card">
+        <div class="finder-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></svg>
+        </div>
+        <h3 class="finder-title">エリアから探す</h3>
+        <p class="finder-desc">全国7エリアで絞り込み</p>
+        <p class="finder-sample">関東・関西・東北・九州…</p>
+        <span class="finder-cta">選ぶ <em>→</em></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 5. エリアから探す（タブ展開） -->
+<!-- ====================================================== -->
+<section class="area-section" id="area">
+  <div class="container">
+    <p class="section-eyebrow">― エリアから探す ―</p>
+    <h2 class="section-title">日本のどこへ、行きますか。</h2>
+
+    <div class="area-tabs" role="tablist" id="areaTabs">
+      <button class="area-tab is-active" data-area="all" role="tab" aria-selected="true">すべて</button>
+      <button class="area-tab" data-area="北海道・東北" role="tab">北海道・東北</button>
+      <button class="area-tab" data-area="関東" role="tab">関東</button>
+      <button class="area-tab" data-area="中部" role="tab">中部</button>
+      <button class="area-tab" data-area="関西" role="tab">関西</button>
+      <button class="area-tab" data-area="中国・四国" role="tab">中国・四国</button>
+      <button class="area-tab" data-area="九州" role="tab">九州</button>
+      <button class="area-tab" data-area="沖縄" role="tab">沖縄</button>
+    </div>
+
+    <div class="area-content" id="areaContent">
+      <!-- JSで動的生成 -->
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 6. 全観光地グリッド -->
+<!-- ====================================================== -->
+<section class="grid-section" id="grid">
+  <div class="container">
+    <p class="section-eyebrow">― すべての観光地から探す ―</p>
+    <h2 class="section-title">
+      全国 <span id="totalCount">192</span>の<br class="sp-only" />
+      観光地・周辺エリア
+    </h2>
+
+    <div class="grid-toolbar">
+      <div class="grid-search">
+        <span class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-3.5-3.5"/></svg>
+        </span>
+        <input type="text" id="gridSearch" placeholder="観光地名で検索…" />
+      </div>
+
+      <div class="grid-filters">
+        <select id="filterArea" aria-label="エリアで絞り込み">
+          <option value="all">エリア：すべて</option>
+          <option value="北海道・東北">北海道・東北</option>
+          <option value="関東">関東</option>
+          <option value="中部">中部</option>
+          <option value="関西">関西</option>
+          <option value="中国・四国">中国・四国</option>
+          <option value="九州">九州</option>
+          <option value="沖縄">沖縄</option>
+        </select>
+
+        <select id="filterStatus" aria-label="公開状態で絞り込み">
+          <option value="all">公開状態：すべて</option>
+          <option value="published">公開済みのみ</option>
+          <option value="coming_soon">近日公開</option>
+        </select>
+
+        <select id="filterType" aria-label="種別で絞り込み">
+          <option value="all">種別：すべて</option>
+          <option value="main">親観光地</option>
+          <option value="around">周辺エリア</option>
+        </select>
+
+        <select id="sortOrder" aria-label="並び替え">
+          <option value="popular">並び替え：人気順</option>
+          <option value="kana">五十音順</option>
+          <option value="price_asc">価格安い順</option>
+          <option value="rating_desc">評価高い順</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="grid-result-count" id="gridResultCount"></p>
+
+    <div class="grid" id="gridContainer">
+      <!-- JSで動的生成 -->
+    </div>
+
+    <div class="grid-more">
+      <button class="btn-more" id="loadMore">もっと見る <span id="remainingCount"></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 7. 数字で見る信頼（実績パネル） -->
+<!-- ====================================================== -->
+<section class="stats">
+  <div class="container">
+    <p class="section-eyebrow">― 数字で見る、私たちのこと ―</p>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <p class="stat-num" data-count="192">0</p>
+        <p class="stat-label">観光地数</p>
+        <p class="stat-desc">親30観光地 + 周辺162エリア</p>
+      </div>
+      <div class="stat-item">
+        <p class="stat-num" data-count="150" data-suffix="+">0</p>
+        <p class="stat-label">提携店舗数</p>
+        <p class="stat-desc">全国の着物レンタル店</p>
+      </div>
+      <div class="stat-item">
+        <p class="stat-num" data-count="4.6" data-decimal="1" data-prefix="★">0</p>
+        <p class="stat-label">平均評価</p>
+        <p class="stat-desc">掲載店舗の実利用者評価</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 8. 口コミ・利用者の声 -->
+<!-- ====================================================== -->
+<section class="reviews">
+  <div class="container">
+    <p class="section-eyebrow">― 利用者の声 ―</p>
+    <h2 class="section-title">着物で旅した、みんなの一日。</h2>
+
+    <div class="reviews-track">
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">A</span>
+          <div>
+            <p class="review-name">あいさん</p>
+            <p class="review-spot">浅草で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"友達と着物で初詣に行きました。お店もたくさんあって迷ったけど、このサイトの比較で決めやすかったです。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">Y</span>
+          <div>
+            <p class="review-name">ゆきさん</p>
+            <p class="review-spot">京都・嵐山で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"職場の人にも勧めたい体験。竹林の中で着物を着ると、本当に物語の中にいるみたいでした。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">M</span>
+          <div>
+            <p class="review-name">まりこさん</p>
+            <p class="review-spot">鎌倉で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"紫陽花の時期に行って大正解。お店も丁寧で、写真もたくさん撮ってもらえました。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">S</span>
+          <div>
+            <p class="review-name">さくらさん</p>
+            <p class="review-spot">金沢で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"加賀友禅を着られて感動しました。茶屋街の景色とぴったりで、写真がどれも絵になります。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">H</span>
+          <div>
+            <p class="review-name">ひかるさん</p>
+            <p class="review-spot">川越で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"小江戸の町並みと着物が本当に合う。デートにもおすすめです。お値段も手頃でした。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+
+      <article class="review-card">
+        <div class="review-head">
+          <span class="review-avatar">R</span>
+          <div>
+            <p class="review-name">りなさん</p>
+            <p class="review-spot">飛騨高山で利用</p>
+          </div>
+        </div>
+        <p class="review-body">"古い町並みと着物の組み合わせが最高でした。地元のお店の方も親切で、また来たいです。"</p>
+        <p class="review-stars">★★★★★</p>
+      </article>
+    </div>
+
+    <div class="reviews-more">
+      <button class="btn-text">もっと見る →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 9. FAQ -->
+<!-- ====================================================== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <p class="section-eyebrow">― よくあるご質問 ―</p>
+    <h2 class="section-title">はじめての方へ。</h2>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>着物レンタルの予約はどれくらい前にすべき？</summary>
+        <div class="faq-answer">
+          <p>多くのお店では1週間前までの予約がおすすめです。桜・紅葉などのハイシーズンや週末は、1ヶ月前から埋まり始めるお店もあります。当日予約可能な店舗もありますが、希望のプランを確実に押さえたい場合は早めの予約をおすすめします。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>着物の知識がなくても大丈夫？</summary>
+        <div class="faq-answer">
+          <p>はい、まったく問題ありません。本サイトに掲載しているお店はすべて着付け師が常駐しており、着物選びから着付け、ヘアセットまでスタッフがサポートします。初めての方向けのプランも豊富にあります。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>料金の相場はどれくらい？</summary>
+        <div class="faq-answer">
+          <p>観光地着物レンタルの相場は、1日プランで¥2,500〜¥5,000程度です。着付け・小物・バッグ込みが基本。プレミアム着物やヘアセット付きプランは¥5,000〜¥8,000ほど。各観光地の記事内で料金を比較できます。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>雨の日でも着物レンタルできる？</summary>
+        <div class="faq-answer">
+          <p>はい、雨の日でもレンタル可能です。多くの店舗が雨用の足袋カバーや傘を無料で貸し出しています。一部の店舗では雨の日割引もあります。雨の中の着物姿もまた風情があると評判です。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>カップルやグループでも借りられる？</summary>
+        <div class="faq-answer">
+          <p>もちろん可能です。男性用着物・カップルプラン・グループ割引を用意している店舗が多数あります。卒業旅行・修学旅行の団体予約も受け付けているお店もあります。詳しくは各観光地記事の店舗情報をご確認ください。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>持参するものはありますか？</summary>
+        <div class="faq-answer">
+          <p>基本的に手ぶらでOKです。着物・小物・草履・バッグはすべてレンタル料金に含まれます。ヘアセットを希望する場合や、自分のスマートフォン・財布などの貴重品をお持ちください。多くの店舗で荷物の預かりサービスがあります。</p>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>どの観光地が初心者におすすめ？</summary>
+        <div class="faq-answer">
+          <p>初めて着物で観光される方には、店舗数が多く撮影スポットも豊富な「浅草」「京都・嵐山」「鎌倉」がおすすめです。これらの観光地はレンタル店舗の競争があり、サービスや価格帯の選択肢が広いのが特徴です。</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 10. 監修者紹介 -->
+<!-- ====================================================== -->
+<section class="supervisor">
+  <div class="container">
+    <p class="section-eyebrow">― 監修 ―</p>
+    <div class="supervisor-card">
+      <div class="supervisor-photo">
+        <img src="assets/images/supervisor.webp" alt="監修者 橘紗英子" loading="lazy" />
+        <span class="supervisor-tag">監修者</span>
+      </div>
+      <div class="supervisor-body">
+        <p class="supervisor-name">橘 紗英子<small>たちばな さえこ</small></p>
+        <p class="supervisor-title">着物コーディネーター / きものスタイリスト協会 認定</p>
+        <p class="supervisor-bio">
+          京都府出身。京都市内の老舗呉服店で15年間勤務後、独立。観光地での着物レンタル文化の普及と、初心者にも楽しめる着物コーディネートを発信。著書『はじめての観光地着物』など。
+        </p>
+        <p class="supervisor-note">
+          ― 監修方針 ―<br />
+          本サイトの掲載店舗・口コミ・コーディネート情報を、着物専門家の視点で監修しています。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- 11. フッター -->
+<!-- ====================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-brand">
+        <p class="footer-logo">きものたび</p>
+        <p class="footer-desc">全国の観光地で楽しめる着物レンタル店を、エリア・観光地別に比較できるガイドサイト。</p>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">人気観光地</p>
+        <ul>
+          <li><a href="#">浅草</a></li>
+          <li><a href="#">京都・祇園</a></li>
+          <li><a href="#">京都・嵐山</a></li>
+          <li><a href="#">鎌倉</a></li>
+          <li><a href="#">金沢</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">エリアから探す</p>
+        <ul>
+          <li><a href="#">関東</a></li>
+          <li><a href="#">関西</a></li>
+          <li><a href="#">中部</a></li>
+          <li><a href="#">九州</a></li>
+          <li><a href="#">その他のエリア</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="footer-heading">サイト情報</p>
+        <ul>
+          <li><a href="#">運営会社</a></li>
+          <li><a href="#">監修者紹介</a></li>
+          <li><a href="#">プライバシーポリシー</a></li>
+          <li><a href="#">利用規約</a></li>
+          <li><a href="#">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <small>&copy; 2026 きものたび. All rights reserved.</small>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/data/spots-data.js"></script>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
